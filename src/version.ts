@@ -5,10 +5,20 @@ export interface ReleaseEntry {
   highlights: string[];
 }
 
-export const APP_VERSION = '0.4.0';
-export const BUILD_CODENAME = 'Cosmic Cinema';
+export const APP_VERSION = '1.0.0';
+export const BUILD_CODENAME = 'Cosmic Horizon';
 
 export const RELEASE_HISTORY: ReleaseEntry[] = [
+  {
+    version: '1.0.0',
+    codename: 'Cosmic Horizon',
+    date: '2026-12-10',
+    highlights: [
+      'Production release of Cosmos Atlas spanning 6 interactive observatory worlds, 18 discovery stamps, and 5 animated canvas explainer reels.',
+      'Refined responsive desktop Navbar layout to keep all 6 world tabs and the Cosmic Passport badge aligned on a single unclipped row from 1024px to 1440px+.',
+      'Published README documentation, Keep a Changelog release notes, and verified end-to-end production build.',
+    ],
+  },
   {
     version: '0.4.0',
     codename: 'Cosmic Cinema',
