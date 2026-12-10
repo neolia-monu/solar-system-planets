@@ -5,10 +5,20 @@ export interface ReleaseEntry {
   highlights: string[];
 }
 
-export const APP_VERSION = '0.3.0';
-export const BUILD_CODENAME = 'Starlight & Sky';
+export const APP_VERSION = '0.4.0';
+export const BUILD_CODENAME = 'Cosmic Cinema';
 
 export const RELEASE_HISTORY: ReleaseEntry[] = [
+  {
+    version: '0.4.0',
+    codename: 'Cosmic Cinema',
+    date: '2026-12-10',
+    highlights: [
+      'Launched Cosmic Cinema with 5 animated 60fps canvas explainer video reels covering photons, tides & eclipses, stellar nucleosynthesis, sky color, and cosmic scale.',
+      'Added full theater controls: chapter markers, synchronized captions, playback speed, optional Web Speech narration, fullscreen, and downloadable .webm video recording.',
+      'Built the Stargazer Notebook field guide with zero-telescope night-sky tips, Pocket Solar System scale analogies, Light-Travel Time Machine, and external observatory links.',
+    ],
+  },
   {
     version: '0.3.0',
     codename: 'Starlight & Sky',
