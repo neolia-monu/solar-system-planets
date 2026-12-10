@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-observatory-base: #040714;
+  --color-observatory-card: #0b1126;
+  --color-starlight-gold: #f5c469;
+  --color-nebula-cyan: #38bdf8;
+  --color-aurora-emerald: #34d399;
+  --color-sunset-coral: #fb7185;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-observatory: #040714;
+  --bg-card: rgba(11, 17, 38, 0.72);
+  --border-glass: rgba(148, 163, 184, 0.16);
+  --accent-gold: #f5c469;
+  --accent-cyan: #38bdf8;
+  --accent-emerald: #34d399;
+  --accent-coral: #fb7185;
+}
+
+html,
+body {
+  background-color: var(--bg-observatory);
+  color: #e2e8f0;
+  font-family: var(--font-sans);
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+code,
+pre,
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Frosted Glass Observatory Surfaces */
+.glass-card {
+  background: linear-gradient(
+    145deg,
+    rgba(11, 17, 38, 0.82) 0%,
+    rgba(7, 11, 27, 0.72) 100%
+  );
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  box-shadow:
+    0 18px 40px -24px rgba(0, 0, 0, 0.85),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.06);
+}
+
+.glass-card-hover {
+  transition:
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 240ms ease,
+    box-shadow 240ms ease;
+}
+
+.glass-card-hover:hover {
+  transform: translateY(-2px);
+  border-color: rgba(56, 189, 248, 0.35);
+  box-shadow:
+    0 22px 48px -22px rgba(56, 189, 248, 0.22),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.1);
+}
+
+.glass-pill {
+  background: rgba(11, 17, 38, 0.78);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+.observatory-glow {
+  background:
+    radial-gradient(ellipse 75% 45% at 50% -10%, rgba(56, 189, 248, 0.14), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 85% 15%, rgba(245, 196, 105, 0.08), transparent 65%),
+    radial-gradient(ellipse 55% 40% at 15% 85%, rgba(52, 211, 153, 0.06), transparent 65%);
+}
+
+/* Subtle Observatory Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #040714;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 9999px;
+  border: 2px solid #040714;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.45);
+}
+
+/* Calm Motion Overrides */
+.calm-motion *,
+.calm-motion *::before,
+.calm-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

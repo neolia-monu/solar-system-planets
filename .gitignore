@@ -1,0 +1,19 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.*
+
+# Build outputs
+dist
+dist-ssr
+*.tsbuildinfo
+
+# Deployment & local env
+.vercel
+.env
+.env.*
+*.local
+
+# OS & Editor
+.DS_Store
+Thumbs.db
