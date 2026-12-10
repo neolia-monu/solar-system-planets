@@ -5,10 +5,21 @@ export interface ReleaseEntry {
   highlights: string[];
 }
 
-export const APP_VERSION = '0.1.0';
-export const BUILD_CODENAME = 'First Light';
+export const APP_VERSION = '0.2.0';
+export const BUILD_CODENAME = 'Orrery & Tides';
 
 export const RELEASE_HISTORY: ReleaseEntry[] = [
+  {
+    version: '0.2.0',
+    codename: 'Orrery & Tides',
+    date: '2026-12-10',
+    highlights: [
+      'Added interactive 60fps Solar System Orrery with Keplerian orbits, Habitable Zone ring, Halley’s Comet tails, and Artistic vs Logarithmic scale toggle.',
+      'Added Planet Dossier with rotating planet preview canvas and Weight & Age Calculator across every world.',
+      'Built Dual-Canvas Moon Phase & Eclipse Lab with Spring/Neap ocean tidal bulges, Total Solar Eclipse corona, and Copper Blood Moon.',
+      'Added Alien Moons Gallery showcasing Europa, Titan, Io, Enceladus, Ganymede, Triton, and Phobos & Deimos.',
+    ],
+  },
   {
     version: '0.1.0',
     codename: 'First Light',
