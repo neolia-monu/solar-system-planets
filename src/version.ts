@@ -5,10 +5,21 @@ export interface ReleaseEntry {
   highlights: string[];
 }
 
-export const APP_VERSION = '0.2.0';
-export const BUILD_CODENAME = 'Orrery & Tides';
+export const APP_VERSION = '0.3.0';
+export const BUILD_CODENAME = 'Starlight & Sky';
 
 export const RELEASE_HISTORY: ReleaseEntry[] = [
+  {
+    version: '0.3.0',
+    codename: 'Starlight & Sky',
+    date: '2026-12-10',
+    highlights: [
+      'Added Star Lifecycle Simulator from Molecular Nebula through Red Giants, Supernovae, Neutron Stars, and relativistic Black Holes.',
+      'Built interactive Hertzsprung–Russell Diagram plotting 12 real stars by temperature and luminosity, plus Night Sky Constellation Dome with Bortle light-pollution slider.',
+      'Created Sky Theory Rayleigh Scattering Lab comparing Earth, Mars, Venus, and the Moon across solar elevations.',
+      'Added 0–600 km Atmosphere Elevator with Aurora Borealis curtains and Axial Tilt & Seasons / Star Twinkling mini-labs.',
+    ],
+  },
   {
     version: '0.2.0',
     codename: 'Orrery & Tides',
